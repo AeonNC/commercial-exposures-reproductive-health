@@ -15,8 +15,8 @@ PhD research project: Nikhil S A.
 |---|---|---|
 | 1. Intake and claim audit | Done | docs/01_intake_claim_audit.md |
 | 2. Research questions | Approved 2026-12-02 | docs/02_research_questions.md |
-| 3. Literature map | Draft, awaiting approval | docs/03_literature_map.md |
-| 4. Gap / novelty audit | Not started | — |
+| 3. Literature map | Approved 2026-12-02 | docs/03_literature_map.md |
+| 4. Gap / novelty audit | Draft, awaiting decision | docs/04_gap_novelty_audit.md |
 
 ## Rules
 No fabricated papers, data or results. Every claim gets an evidence label (fact / strong evidence / inference / unverified / speculation).
