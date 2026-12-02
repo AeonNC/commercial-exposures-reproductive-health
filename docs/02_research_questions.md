@@ -1,3 +1,5 @@
+> **Superseded 2026-12-02** by the revised RQs in docs/05_contribution.md (one-paper decision).
+
 # Phase 2: Research Questions (approved 2026-12-02)
 
 **Scope decisions:** A + B mixed (systematic review + NHANES analysis), both sexes, global plus India, target SCIE.
